@@ -1,0 +1,6 @@
+@CrudApi_xUnit_HostAddress = http://localhost:5233
+
+GET {{CrudApi_xUnit_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
